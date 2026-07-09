@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" fill="none" role="img" aria-label="Subtle texture divider">
+  <defs>
+    <filter id="noise" x="-10%" y="-100%" width="120%" height="300%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="17"/><feColorMatrix type="saturate" values="0"/></filter>
+    <linearGradient id="fade" x1="0" y1="14" x2="1200" y2="14" gradientUnits="userSpaceOnUse"><stop stop-color="#A855F7" stop-opacity="0"/><stop offset=".5" stop-color="#A855F7" stop-opacity=".18"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M0 14H1200" stroke="#27272A"/>
+  <rect y="9" width="1200" height="10" fill="url(#fade)" filter="url(#noise)" opacity=".28"/>
+</svg>
