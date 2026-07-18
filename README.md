@@ -10,11 +10,13 @@
   From first interaction to production.
 </p>
 
+<!-- GitHub READMEs do not support responsive CSS. Keep this as a 2×2 grid so
+     every linked button remains comfortably tappable on narrow screens. -->
 <p align="center">
-  <a href="https://ishant-devdesign.vercel.app"><img src="./assets/button-primary.svg" width="23%" alt="Portfolio" /></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1Ih9S65PTG4j8IGBPIzQb5zGgCWKv_PAB/view"><img src="./assets/button-secondary.svg" width="23%" alt="Resume" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/ishant-devdesign/"><img src="./assets/button-linkedin.svg" width="23%" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:ishant.devdesign@gmail.com"><img src="./assets/button-email.svg" width="23%" alt="Email" /></a>
+  <a href="https://ishant-devdesign.vercel.app"><img src="./assets/button-primary.svg" width="47%" alt="Portfolio" /></a>&nbsp;
+  <a href="https://drive.google.com/file/d/1Ih9S65PTG4j8IGBPIzQb5zGgCWKv_PAB/view"><img src="./assets/button-secondary.svg" width="47%" alt="Resume" /></a><br />
+  <a href="https://www.linkedin.com/in/ishant-devdesign/"><img src="./assets/button-linkedin.svg" width="47%" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ishant.devdesign@gmail.com"><img src="./assets/button-email.svg" width="47%" alt="Email" /></a>
 </p>
 
 <img src="./assets/grid.svg" width="100%" alt="" />
@@ -46,11 +48,13 @@ I work where interface design meets frontend engineering—turning clear product
 
 Let's build something meaningful.
 
+<!-- A 2×2 linked-button grid is the most reliable responsive layout GitHub's
+     README sanitizer permits: no custom CSS or media queries are available. -->
 <p>
-  <a href="https://ishant-devdesign.vercel.app"><img src="./assets/button-primary.svg" width="23%" alt="Portfolio" /></a>&nbsp;
-  <a href="https://drive.google.com/file/d/1Ih9S65PTG4j8IGBPIzQb5zGgCWKv_PAB/view"><img src="./assets/button-secondary.svg" width="23%" alt="Resume" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/ishant-devdesign/"><img src="./assets/button-linkedin.svg" width="23%" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:ishant.devdesign@gmail.com"><img src="./assets/button-email.svg" width="23%" alt="Email" /></a>
+  <a href="https://ishant-devdesign.vercel.app"><img src="./assets/button-primary.svg" width="47%" alt="Portfolio" /></a>&nbsp;
+  <a href="https://drive.google.com/file/d/1Ih9S65PTG4j8IGBPIzQb5zGgCWKv_PAB/view"><img src="./assets/button-secondary.svg" width="47%" alt="Resume" /></a><br />
+  <a href="https://www.linkedin.com/in/ishant-devdesign/"><img src="./assets/button-linkedin.svg" width="47%" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ishant.devdesign@gmail.com"><img src="./assets/button-email.svg" width="47%" alt="Email" /></a>
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="Thoughtful by design. Precise in code." />
