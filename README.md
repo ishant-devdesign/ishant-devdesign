@@ -62,11 +62,18 @@ I work where interface design meets frontend engineering—turning clear product
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/divider.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture>
 
-## 02 / Activity
+## 02 / Latest writing
+
+<!-- latest-blog:start -->
+<p><a href="https://ishant-devdesign.vercel.app/blogs/a-request-is-not-a-screen-designing-resilient-async-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/latest-blog.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/light/latest-blog.svg"><img src="./assets/latest-blog.svg" width="100%" alt="A Request Is Not a Screen: Designing Resilient Async UI" /></picture></a></p>
+<p><a href="https://ishant-devdesign.vercel.app/blogs/a-request-is-not-a-screen-designing-resilient-async-ui">Read A Request Is Not a Screen: Designing Resilient Async UI</a> · <a href="https://ishant-devdesign.vercel.app/blogs">All articles</a></p>
+<!-- latest-blog:end -->
+
+## 03 / Activity
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ishant-devdesign&amp;bg_color=09090B&amp;color=A1A1AA&amp;line=A855F7&amp;point=FAFAFA&amp;area=true&amp;area_color=A855F7&amp;hide_border=true&amp;radius=14&amp;hide_title=true"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ishant-devdesign&amp;bg_color=F8FAFC&amp;color=475569&amp;line=7C3AED&amp;point=6D28D9&amp;area=true&amp;area_color=C4B5FD&amp;hide_border=true&amp;radius=14&amp;hide_title=true"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ishant-devdesign&amp;bg_color=09090B&amp;color=A1A1AA&amp;line=A855F7&amp;point=FAFAFA&amp;area=true&amp;area_color=A855F7&amp;hide_border=true&amp;radius=14&amp;hide_title=true" width="100%" alt="Ishant's GitHub contribution graph" /></picture></p>
 
-## 03 / Connect
+## 04 / Connect
 
 Let's build something meaningful.
 

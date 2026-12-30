@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="A Request Is Not a Screen: Designing Resilient Async UI">
+  <rect x="1" y="1" width="1198" height="250" rx="21" fill="#F8FAFC" stroke="#D4DAE3" stroke-width="2"/>
+  <path d="M1 26Q1 1 26 1H1174Q1199 1 1199 26" stroke="#6D28D9" stroke-width="2" opacity=".55"/>
+  <circle cx="51" cy="37" r="4" fill="#6D28D9"/>
+  <text x="65" y="42" fill="#6D28D9" font-family="system-ui, sans-serif" font-size="13" font-weight="650" letter-spacing="2">LATEST ARTICLE / FIELD NOTES</text>
+  <text x="48" y="98" fill="#17202E" font-family="system-ui, sans-serif" font-size="32" font-weight="650">A Request Is Not a Screen: Designing Resilient Async UI</text>
+  <path d="M48 157H1152" stroke="#D4DAE3"/>
+  <text x="48" y="191" fill="#475569" font-family="system-ui, sans-serif" font-size="18">Keep search, refresh, and retry predictable with request ownership, cancellation, meaningful</text><text x="48" y="216" fill="#475569" font-family="system-ui, sans-serif" font-size="18">loading states, and visible recovery paths.</text>
+  <circle cx="1108" cy="72" r="28" fill="#EDE9FE" stroke="#D4DAE3"/>
+  <path d="M1098 63H1117V82H1113V69.8L1098 84L1094 80L1108 67H1098Z" fill="#6D28D9"/>
+</svg>
