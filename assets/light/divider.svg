@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" fill="none" role="img" aria-label="Section divider">
+  <path d="M0 16H1200" stroke="#CDD5DF"/>
+  <path d="M0 16H72" stroke="#7C3AED" stroke-width="2"/>
+  <circle cx="72" cy="16" r="2.5" fill="#6D28D9"/>
+</svg>

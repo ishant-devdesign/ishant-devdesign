@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="38" viewBox="0 0 97 38" role="img" aria-label="Vercel">
+  <rect x=".5" y=".5" width="96" height="37" rx="10" fill="#111113" stroke="#303036"/>
+  <svg x="11" y="10" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#C084FC" d="m12 1.608l12 20.784H0Z"/></svg>
+  <text x="38" y="24" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">Vercel</text>
+</svg>

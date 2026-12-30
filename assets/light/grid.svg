@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" fill="none" role="img" aria-label="Decorative grid">
+  <g stroke="#CDD5DF" opacity=".62">
+    <path d="M0 0H1200M0 24H1200M0 48H1200M0 71.5H1200"/>
+    <path d="M40 0V72M80 0V72M120 0V72M160 0V72M200 0V72M240 0V72M280 0V72M320 0V72M360 0V72M400 0V72M440 0V72M480 0V72M520 0V72M560 0V72M600 0V72M640 0V72M680 0V72M720 0V72M760 0V72M800 0V72M840 0V72M880 0V72M920 0V72M960 0V72M1000 0V72M1040 0V72M1080 0V72M1120 0V72M1160 0V72"/>
+  </g>
+  <rect x="560" y="35.5" width="80" height="1" fill="#7C3AED"/>
+  <circle cx="600" cy="36" r="2.5" fill="#6D28D9"/>
+</svg>
